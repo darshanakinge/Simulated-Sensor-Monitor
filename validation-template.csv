@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,3 records processed with 2 exceeded and 1 within threshold,3 records processed with 2 exceeded and 1 within threshold,PASS,Terminal output and processed-data.csv
+T02,Empty input,Reject file with no sensor records,Error: Input CSV contains no sensor records,PASS,Terminal output
+T03,Constraint violation,Reject unsupported sensor humidity,Error: Row 2: Unsupported sensor humidity,PASS,Terminal output

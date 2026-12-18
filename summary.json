@@ -1,0 +1,21 @@
+{
+    "total_records": 24,
+    "threshold_exceeded": 13,
+    "within_threshold": 11,
+    "sensor_counts": {
+        "voltage": 8,
+        "current": 7,
+        "temperature": 9
+    },
+    "status_counts": {
+        "open": 6,
+        "pending": 11,
+        "closed": 7
+    },
+    "sensor_units": {
+        "voltage": "V",
+        "current": "A",
+        "temperature": "\u00b0C"
+    },
+    "simulation_only": true
+}
